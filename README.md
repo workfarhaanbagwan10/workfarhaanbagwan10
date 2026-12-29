@@ -30,8 +30,6 @@ Currently focused on developing practical skills in:
 ### 🚀 Featured Projects
 
 - **VanRakshak** – AI-powered wildlife crime detection prototype using YOLO, OpenCV, Flask and Telegram alerts.
-- **[Project 2]** – [Short project description]
-- **[Project 3]** – [Short project description]
 
 ### 📚 Currently Learning
 
@@ -44,8 +42,8 @@ Currently focused on developing practical skills in:
 ### 🤝 Connect With Me
 
 - GitHub: https://github.com/workfarhaanbagwan10
-- LinkedIn: [Your LinkedIn URL]
-- Email: [Your professional email]
+- LinkedIn: (https://www.linkedin.com/in/farhaan-bagwan-a4b7b82a0/)
+- Email:workfarhaanbagwan10@gmail.com
 
 ---
 
